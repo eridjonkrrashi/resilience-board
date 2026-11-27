@@ -1,17 +1,10 @@
 # Resilience Board
 
-## Live Deployment
-
 ## Demo Video
 
 [Watch the Full Chaos Recovery Demo](https://youtu.be/lXCiAZh3QTA)
 
-Public API:
-
-* http://3.75.253.170/docs
-* http://3.75.253.170/health
-* http://3.75.253.170/health/score
-* http://3.75.253.170/metrics
+The platform was deployed live on AWS EC2 (k3s, Nginx reverse proxy, Elastic IP). The public demo instance is currently offline, so the video above shows the full chaos-injection and recovery flow end to end.
 
 Production Infrastructure:
 
